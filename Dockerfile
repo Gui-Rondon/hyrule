@@ -1,7 +1,7 @@
 # One image per service: docker build --build-arg SERVICE=tags-api .
 # SERVICES_DIR defaults to the reference adopter shipped in this repo; a
 # consumer of the framework with its own services directory overrides it.
-FROM golang:1.27@sha256:fe517acaa580cc7915457080f850c37e618b3c1e750f98b58fc6429b605147a1 AS build
+FROM golang:1.27@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
